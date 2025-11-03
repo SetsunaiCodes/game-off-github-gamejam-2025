@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.10.2" orientation="isometric" renderorder="right-down" width="20" height="20" tilewidth="32" tileheight="16" infinite="0" nextlayerid="3" nextobjectid="109">
+ <editorsettings>
+  <export target="../../maps/testing.lua" format="lua"/>
+ </editorsettings>
+ <tileset firstgid="1" name="testingBlock" tilewidth="32" tileheight="32" tilecount="1" columns="1">
+  <image source="../tilesets/testingBlock.png" width="32" height="32"/>
+ </tileset>
+ <layer id="1" name="Ground" width="20" height="20">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,1,1,0,0,0,1,1,0,0,0,0,0,0,
+0,0,0,0,0,0,0,1,1,0,0,0,1,1,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,1,1,0,0,0,1,1,0,0,0,0,0,0,
+0,0,0,0,0,0,0,1,1,0,0,0,1,1,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="2" name="GroundCollider">
+  <object id="91" x="96" y="80" width="16" height="16"/>
+  <object id="92" x="96" y="96" width="16" height="16"/>
+  <object id="93" x="112" y="96" width="16" height="16"/>
+  <object id="94" x="112" y="80" width="16" height="16"/>
+  <object id="97" x="112" y="144" width="16" height="16"/>
+  <object id="98" x="96" y="144" width="16" height="16"/>
+  <object id="99" x="96" y="160" width="16" height="16"/>
+  <object id="100" x="112" y="160" width="16" height="16"/>
+  <object id="101" x="192" y="160" width="16" height="16"/>
+  <object id="102" x="176" y="160" width="16" height="16"/>
+  <object id="103" x="176" y="144" width="16" height="16"/>
+  <object id="104" x="192" y="144" width="16" height="16"/>
+  <object id="105" x="176" y="80" width="16" height="16"/>
+  <object id="106" x="176" y="96" width="16" height="16"/>
+  <object id="107" x="192" y="96" width="16" height="16"/>
+  <object id="108" x="192" y="80" width="16" height="16"/>
+ </objectgroup>
+</map>
